@@ -1,174 +1,29 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sri Gopal Enterprises | Plywood, Boards &amp; Laminates Wholesale, Hyderabad</title>
-<meta name="description" content="Sri Gopal Enterprises, Baradari, Hyderabad. Wholesale plywood, block boards, MDF, flush doors, laminates and hardware. Authorized dealer for Centuryply and Greenply.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"HardwareStore","name":"Sri Gopal Enterprises","telephone":"+919032295442","address":{"@type":"PostalAddress","streetAddress":"Shop No 5-3-292/2, Baradari, 14-2-3","addressLocality":"Hyderabad","addressRegion":"Telangana","postalCode":"500012","addressCountry":"IN"}}
-</script>
-<style>
-:root{--ink:#2a1c13;--paper:#f7f5f0;--line:#ddd6c8;--brass:#b9791f;--ply:#d9b98a;--ply2:#c29a63;--green:#1f7a4d;--text:#3a2f27}
-@media (prefers-color-scheme:dark){:root{--paper:#1b1511;--ink:#f1e8da;--line:#3b3027;--text:#d9cfc0}}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--text);font:400 1.05rem/1.6 "Source Sans 3",system-ui,sans-serif}
-h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;color:var(--ink);line-height:1.1;margin:0}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-header{border-bottom:1px solid var(--line)}
-.bar{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:12px;flex-wrap:wrap}
-.logo{font:800 1.25rem "Bricolage Grotesque",sans-serif;color:var(--ink);text-decoration:none}
-nav a{margin-left:18px;text-decoration:none;font-weight:600}
-nav a:hover{color:var(--brass)}
-/* hero: plywood edge, stacked veneer layers */
-.hero{background:#2a1c13;color:#f4ead9;position:relative;overflow:hidden}
-.hero .wrap{padding-top:64px;padding-bottom:72px;position:relative;z-index:1}
-.hero h1{color:#fff7e8;font-size:clamp(2.2rem,6vw,4rem);font-weight:800;max-width:14ch}
-.hero p{max-width:46ch;font-size:1.15rem;margin:18px 0 26px}
-.layers{position:absolute;right:0;top:0;bottom:0;width:34%;background:repeating-linear-gradient(0deg,var(--ply) 0 14px,var(--ply2) 14px 17px,#7a3a22 17px 19px,var(--ply) 19px 33px,var(--ply2) 33px 36px)}
-@media(max-width:720px){.layers{width:100%;opacity:.12}}
-.btn{display:inline-block;padding:13px 22px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:1rem;font-family:inherit}
-.btn.wa{background:var(--green);color:#fff}
-.btn.ghost{border-color:#f4ead9;color:#f4ead9;margin-left:8px}
-.btn.ghost:hover,.btn.wa:hover{filter:brightness(1.12)}
-section{padding:56px 0;border-bottom:1px solid var(--line)}
-section h2{font-size:clamp(1.6rem,4vw,2.3rem);margin-bottom:8px}
-.sub{margin:0 0 28px;max-width:60ch}
-/* product rows: grouped list, not identical cards */
-.group{display:grid;grid-template-columns:200px 1fr;gap:10px 28px;padding:20px 0;border-top:2px solid var(--ink)}
-.group:first-of-type{margin-top:8px}
-.group h3{font-size:1.25rem}
-.group ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
-.group li{background:transparent;border:1px solid var(--line);padding:4px 12px;border-radius:20px;font-size:.98rem}
-@media(max-width:640px){.group{grid-template-columns:1fr}}
-.brands{display:flex;gap:16px;flex-wrap:wrap}
-.brand{font:800 1.6rem "Bricolage Grotesque",sans-serif;color:var(--ink);padding:14px 26px;border:2px solid var(--ink);border-radius:6px}
-form{display:grid;gap:14px;max-width:560px}
-label{display:grid;gap:4px;font-weight:600}
-input,select,textarea{font:inherit;padding:11px;border:1px solid var(--ink);border-radius:6px;background:transparent;color:var(--ink)}
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:40px}
-@media(max-width:720px){.cols{grid-template-columns:1fr}}
-address{font-style:normal}
-footer{padding:28px 0;font-size:.92rem}
-.float{position:fixed;right:16px;bottom:16px;background:var(--green);color:#fff;padding:13px 18px;border-radius:40px;font-weight:600;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3);z-index:5}
-.group li.has{border-color:var(--brass)}
-.group li button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
-.group li.has:hover{background:var(--brass);color:#fff}
-dialog{width:min(920px,94vw);max-height:90vh;overflow:auto;border:0;border-radius:8px;background:var(--paper);color:var(--text);padding:20px}
-dialog::backdrop{background:rgba(0,0,0,.75)}
-dialog header{display:flex;justify-content:space-between;align-items:center;border:0;margin-bottom:14px}
-dialog h3{font-size:1.4rem}
-dialog .x{font:inherit;font-weight:600;padding:8px 14px;border:1px solid var(--ink);border-radius:6px;background:transparent;color:var(--ink);cursor:pointer}
-.pics{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
-.pics img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;display:block}
-</style>
-</head>
-<body>
-<header><div class="wrap bar">
-  <a class="logo" href="#">Sri Gopal Enterprises</a>
-  <nav><a href="#products">Products</a><a href="#brands">Brands</a><a href="#enquiry">Get rates</a><a href="#contact">Contact</a></nav>
-</div></header>
-
-<div class="hero">
-  <div class="layers" aria-hidden="true"></div>
-  <div class="wrap">
-    <h1>Plywood and boards, supplied in bulk.</h1>
-    <p>Commercial, marine and BWP plywood, block boards, MDF, flush doors and laminates from Baradari, Hyderabad. Authorized dealer for Centuryply and Greenply.</p>
-    <a class="btn wa" href="https://wa.me/919032295442?text=Hello%20Sri%20Gopal%20Enterprises%2C%20I%20need%20plywood%20rates." target="_blank" rel="noopener">Ask for today's rates on WhatsApp</a>
-    <a class="btn ghost" href="tel:+919032295442">Call 90322 95442</a>
-  </div>
-</div>
-
-<section id="products"><div class="wrap">
-  <h2>What we supply</h2>
-  <p class="sub">Rates change often, so we quote on request. Send your list and quantity.</p>
-  <div class="group"><h3>Plywood</h3><ul>
-    <li>Commercial</li><li>Marine</li><li>Waterproof (BWP)</li><li>Gurjan red core</li><li>Rubberwood</li><li>Hardwood</li><li>Shuttering</li></ul></div>
-  <div class="group"><h3>Boards and doors</h3><ul>
-    <li>Block boards</li><li>Flush doors</li><li>PVC doors</li><li>Plain MDF</li><li>Pre-laminated MDF</li></ul></div>
-  <div class="group"><h3>Laminates and finishes</h3><ul>
-    <li>Decorative laminates (Sunmica)</li><li>Veneers</li></ul></div>
-  <div class="group"><h3>Adhesives and hardware</h3><ul>
-    <li>Fevicol wood glues</li><li>Industrial adhesives</li><li>Furniture hardware</li></ul></div>
-</div></section>
-
-<section id="brands"><div class="wrap">
-  <h2>Brands we stock</h2>
-  <p class="sub">Authorized dealer, so you get genuine material with the manufacturer's warranty.</p>
-  <div class="brands"><div class="brand">Centuryply</div><div class="brand">Greenply</div></div>
-</div></section>
-
-
-
-
-<section id="enquiry"><div class="wrap">
-  <h2>Get today's rates</h2>
-  <p class="sub">Fill this in and it opens WhatsApp with your message ready to send.</p>
-  <form id="f">
-    <label>Your name<input name="n" required autocomplete="name"></label>
-    <label>Product<select name="p">
-      <option>Commercial plywood</option><option>Marine plywood</option><option>BWP plywood</option>
-      <option>Gurjan / hardwood plywood</option><option>Block board</option><option>Flush door</option>
-      <option>MDF</option><option>Laminates / veneer</option><option>Adhesives / hardware</option><option>Other</option></select></label>
-    <label>Thickness and quantity<input name="q" placeholder="e.g. 19 mm, 50 sheets"></label>
-    <button class="btn wa" type="submit">Send on WhatsApp</button>
-  </form>
-</div></section>
-
-<section id="contact"><div class="wrap cols">
-  <div>
-    <h2>Visit or call</h2>
-    <address>Sri Gopal Enterprises<br>Shop No 5-3-292/2, Baradari, 14-2-3<br>Hyderabad, Telangana 500012</address>
-    <p><a href="tel:+919032295442">+91 90322 95442</a> (call or WhatsApp)</p>
-  </div>
-  <div>
-    <h2>Find us</h2>
-    <p><a class="btn wa" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Sri+Gopal+Enterprises+Baradari+Hyderabad+500012">Open in Google Maps</a></p>
-  </div>
-</div></section>
-
-<footer><div class="wrap">&copy; <span id="y"></span> Sri Gopal Enterprises, Hyderabad.</div></footer>
-<a class="float" href="https://wa.me/919032295442" target="_blank" rel="noopener">WhatsApp</a>
-
-<dialog id="dlg"><header><h3 id="dt"></h3><button class="x" id="dx">Close</button></header><div class="pics" id="pics"></div></dialog>
-<script>
-document.getElementById('y').textContent=new Date().getFullYear();
-document.getElementById('f').addEventListener('submit',function(e){
-  e.preventDefault();
-  var d=new FormData(e.target);
-  var m='Hello Sri Gopal Enterprises, I am '+d.get('n')+'. I need rates for: '+d.get('p')+(d.get('q')?' ('+d.get('q')+')':'')+'.';
-  window.open('https://wa.me/919032295442?text='+encodeURIComponent(m),'_blank');
-});
-
-// PHOTOS: put image files in an "images" folder, then list them per product below.
-// The product name must match the text on the page exactly. Products with no photos stay plain text.
-var PHOTOS={
-  // "Commercial":["commercial-1.jpg","commercial-2.jpg"],
-  // "Marine":["marine-1.jpg"]
-};
-var dlg=document.getElementById('dlg');
-document.querySelectorAll('.group li').forEach(function(li){
-  var k=li.textContent.trim(),list=PHOTOS[k];
-  if(!list||!list.length)return;
-  li.classList.add('has');
-  var b=document.createElement('button');b.type='button';b.textContent=k;
-  b.setAttribute('aria-label','View photos of '+k);
-  b.onclick=function(){
-    document.getElementById('dt').textContent=k;
-    var box=document.getElementById('pics');box.innerHTML='';
-    list.forEach(function(f){var i=document.createElement('img');i.src='images/'+f;i.alt=k+' at Sri Gopal Enterprises';i.loading='lazy';box.appendChild(i);});
-    dlg.showModal();
-  };
-  li.textContent='';li.appendChild(b);
-});
-document.getElementById('dx').onclick=function(){dlg.close();};
-dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close();});
-</script>
-</body>
-</html>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sri Gopal Enterprises | Plywood, Boards & Laminates Wholesale, Hyderabad</title><meta name="description" content="Sri Gopal Enterprises, Goshamahal, Hyderabad. Wholesale plywood, block boards, MDF, flush doors, laminates and hardware. Authorized dealer for Centuryply and Greenply.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Serif+Display&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"HardwareStore","name":"Sri Gopal Enterprises","telephone":"+919032295442","address":{"@type":"PostalAddress","streetAddress":"Shop No 5-3-292/2, Goshamahal, 14-2-3","addressLocality":"Hyderabad","addressRegion":"Telangana","postalCode":"500012","addressCountry":"IN"}}</script></head><body>
+<header><div class="wrap bar"><a class="logo" href="index.html">Sri Gopal Enterprises</a><nav><a href="index.html" aria-current="page">Home</a><a href="about.html">About Us</a><a href="catalogues.html">Catalogues</a><a href="know-your-plywood.html">Know Your Plywood</a><a href="locate-us.html">Locate Us</a></nav></div></header>
+<div class="hero"><div class="layers" aria-hidden="true"></div><div class="wrap"><h1>Plywood and boards, supplied in bulk.</h1>
+<p>Commercial, marine and BWP plywood, block boards, MDF, flush doors and laminates from Goshamahal, Hyderabad. Authorized dealer for Centuryply and Greenply.</p>
+<a class="btn wa" href="https://wa.me/919032295442?text=Hello%20Sri%20Gopal%20Enterprises,%20I%20need%20plywood%20rates." target="_blank" rel="noopener">Ask for today's rates on WhatsApp</a><a class="btn ghost" href="tel:+919032295442">Call 90322 95442</a></div></div>
+<section class="legacy"><div class="wrap"><h2>A Legacy in Plywood <span>Since 1995</span></h2><p class="sub">Established in 1995 by Shri Ghanshyamdas Agarwal and continued by his sons, Sri Gopal Enterprises supplies plywood, boards and laminates from Goshamahal, Hyderabad. We work with furniture manufacturers, interior firms, modular makers, retailers and karigars, and as an authorized dealer for Centuryply and Greenply we help them find the right material for their work.</p>
+<a class="btn line" href="about.html">More about us</a></div></section>
+<section><div class="wrap"><h2>What we supply</h2><div class="cols">
+<div><h3>Plywood</h3><p>Commercial, marine, BWP, gurjan red core, rubberwood, hardwood and shuttering.</p></div>
+<div><h3>Boards and doors</h3><p>Block boards, flush doors, PVC doors, plain and pre-laminated MDF.</p></div>
+<div><h3>Laminates</h3><p>Decorative laminates (Sunmica) and veneers.</p></div>
+<div><h3>Adhesives and hardware</h3><p>Fevicol wood glues, industrial adhesives and furniture hardware.</p></div></div>
+<p style="margin-top:24px"><a class="btn line" href="catalogues.html">See the full range</a></p></div></section>
+<section><div class="wrap"><h2>Brands we stock</h2><p class="sub">Authorized dealer for Centuryply and Greenply.</p><span class="brand">Centuryply</span><span class="brand">Greenply</span></div></section>
+<section><div class="wrap"><h2>Why buy from us</h2><div class="cols">
+<div><h3>Authorized dealer</h3><p>Genuine brand material.</p></div><div><h3>One-stop supply</h3><p>Plywood, boards, laminates and adhesives in one order.</p></div>
+<div><h3>Built for the trade</h3><p>Bulk supply for manufacturers, interior and modular work, retailers and karigars.</p></div><div><h3>Quick quotes</h3><p>Send your list on WhatsApp and get rates the same day.</p></div></div></div></section>
+<section><div class="wrap"><h2>Get today's rates</h2><p class="sub">Fill this in and it opens WhatsApp with your message ready to send.</p>
+<form id="f"><label>Your name<input name="n" required autocomplete="name"></label>
+<label>Product<select name="p"><option>Commercial plywood</option><option>Marine plywood</option><option>BWP plywood</option><option>Gurjan / hardwood plywood</option><option>Block board</option><option>Flush door</option><option>MDF</option><option>Laminates / veneer</option><option>Adhesives / hardware</option><option>Other</option></select></label>
+<label>Thickness and quantity<input name="q" placeholder="e.g. 19 mm, 50 sheets"></label><button class="btn wa" type="submit">Send on WhatsApp</button></form></div></section>
+<footer><div class="wrap"><div class="cols"><div><b>Sri Gopal Enterprises</b><br>Plywood, boards and laminates wholesale</div>
+<address>Shop No 5-3-292/2, Goshamahal, 14-2-3<br>Hyderabad, Telangana 500012<br><a href="tel:+919032295442">+91 90322 95442</a></address></div>
+&copy; <span class="yr"></span> Sri Gopal Enterprises, Hyderabad.</div></footer>
+<a class="float" href="https://wa.me/919032295442" target="_blank" rel="noopener">WhatsApp</a><script src="script.js"></script></body></html>
