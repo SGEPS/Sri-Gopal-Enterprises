@@ -6,8 +6,8 @@ window.open('https://wa.me/919440295442?text='+encodeURIComponent(m),'_blank');}
 // PHOTOS: put real photos in the "images" folder and list them per product. The name must match the product exactly.
 // Until a product has photos, a sample wood image is shown.
 var PHOTOS={
-  // "Commercial":["commercial-1.jpg","commercial-2.jpg"],
-  // "Marine":["marine-1.jpg"]
+  "Commercial":["commercial.jpg","commercial-2.jpg"],
+  "Marine":["marine.jpg","marine-2.jpg","marine-3.jpg","marine-4.jpg"]
 };
 var TONES={"Commercial": ["#d8b684", "#a9793f"], "Marine": ["#c8965a", "#8d5a28"], "Waterproof (BWP)": ["#b9824c", "#7a4a22"], "Gurjan red core": ["#a8532f", "#6e2f18"], "Rubberwood": ["#e6cfa2", "#bf9b60"], "Hardwood": ["#8f5c30", "#5c3516"], "Shuttering": ["#a98456", "#4f3318"], "Block boards": ["#d3ad78", "#9a6d36"], "Flush doors": ["#b98a55", "#6f4520"], "PVC doors": ["#e9e4da", "#bfb7a8"], "Plain MDF": ["#b38b5e", "#9a7449"], "Pre-laminated MDF": ["#efe6d6", "#cdbfa5"], "Decorative laminates (Sunmica)": ["#7e8f86", "#56655d"], "Veneers": ["#7a4a2a", "#4a2a14"], "Fevicol wood glues": ["#e8a33a", "#b9791f"], "Industrial adhesives": ["#d9d2c4", "#8b8372"], "Furniture hardware": ["#9a9a96", "#5e5e5b"]};
 function has(k){return PHOTOS[k]&&PHOTOS[k].length;}
@@ -22,7 +22,7 @@ function show(k){document.getElementById('dt').textContent=k;var bx=document.get
   dlg.showModal();}
 if(dlg){
   document.querySelectorAll('.card').forEach(function(c){var k=c.getAttribute('data-k');c.onclick=function(){show(k);};});
-  Object.keys(TONES).forEach(function(k){if(!has(k))probe(k);});
+  Object.keys(TONES).forEach(function(k){if(has(k))thumb(k);else probe(k);});
   document.querySelectorAll('td[data-photo]').forEach(function(td){var k=td.getAttribute('data-photo');if(!TONES[k])return;
     var b=document.createElement('button');b.type='button';b.className='btn line sm';b.textContent='View photos';b.setAttribute('aria-label','View photos of '+k);b.onclick=function(){show(k);};td.appendChild(b);});
   document.getElementById('dx').onclick=function(){dlg.close();};
