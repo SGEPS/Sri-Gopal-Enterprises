@@ -12,12 +12,12 @@ var PHOTOS={
 var TONES={"Commercial": ["#d8b684", "#a9793f"], "Marine": ["#c8965a", "#8d5a28"], "Waterproof (BWP)": ["#b9824c", "#7a4a22"], "Gurjan red core": ["#a8532f", "#6e2f18"], "Rubberwood": ["#e6cfa2", "#bf9b60"], "Hardwood": ["#8f5c30", "#5c3516"], "Shuttering": ["#a98456", "#4f3318"], "Block boards": ["#d3ad78", "#9a6d36"], "Flush doors": ["#b98a55", "#6f4520"], "PVC doors": ["#e9e4da", "#bfb7a8"], "Plain MDF": ["#b38b5e", "#9a7449"], "Pre-laminated MDF": ["#efe6d6", "#cdbfa5"], "Decorative laminates (Sunmica)": ["#7e8f86", "#56655d"], "Veneers": ["#7a4a2a", "#4a2a14"], "Fevicol wood glues": ["#e8a33a", "#b9791f"], "Industrial adhesives": ["#d9d2c4", "#8b8372"], "Furniture hardware": ["#9a9a96", "#5e5e5b"]};
 function has(k){return PHOTOS[k]&&PHOTOS[k].length;}
 function slug(k){return k.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
-function thumb(k){document.querySelectorAll('.card[data-k="'+k+'"] .ph').forEach(function(p){p.style.background='url(images/'+PHOTOS[k][0]+') center/cover';});}
+function thumb(k){document.querySelectorAll('.card[data-k="'+k+'"] .ph').forEach(function(p){p.style.background='url('+PHOTOS[k][0]+') center/cover';});}
 function probe(k){var list=[],i=1;function done(){if(list.length){PHOTOS[k]=list;}}
-  (function next(){var n=slug(k)+(i>1?'-'+i:'')+'.jpg',im=new Image();im.onload=function(){list.push(n);i++;if(i<=6)next();else done();};im.onerror=done;im.src='images/'+n;})();}
+  (function next(){var n=slug(k)+(i>1?'-'+i:'')+'.jpg',im=new Image();im.onload=function(){list.push(n);i++;if(i<=6)next();else done();};im.onerror=done;im.src=n;})();}
 var dlg=document.getElementById('dlg');
 function show(k){document.getElementById('dt').textContent=k;var bx=document.getElementById('pics'),nt=document.getElementById('nt');bx.innerHTML='';nt.textContent='';
-  if(has(k)){PHOTOS[k].forEach(function(n){var i=document.createElement('img');i.src='images/'+n;i.alt=k+' at Sri Gopal Enterprises';i.loading='lazy';bx.appendChild(i);});}
+  if(has(k)){PHOTOS[k].forEach(function(n){var i=document.createElement('img');i.src=n;i.alt=k+' at Sri Gopal Enterprises';i.loading='lazy';bx.appendChild(i);});}
   else{var d=document.createElement('div');d.className='ph';d.style.setProperty('--t1',TONES[k][0]);d.style.setProperty('--t2',TONES[k][1]);bx.appendChild(d);nt.textContent='Sample image. Real photos coming soon.';}
   dlg.showModal();}
 if(dlg){
