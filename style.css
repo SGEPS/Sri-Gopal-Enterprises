@@ -75,3 +75,6 @@ dialog::backdrop{background:rgba(0,0,0,.75)}.dh{display:flex;justify-content:spa
 .home .card:nth-child(even){transform:rotate(.8deg)}.home .card:hover{transform:rotate(-1deg) translateY(-4px)}
 .home .band{clip-path:polygon(0 7%,100% 0,100% 93%,0 100%);padding:76px 0}
 .note{font-size:.9rem;opacity:.75;margin:10px 0 0}
+
+header{position:relative}.quick{position:absolute;top:18px;right:20px;display:flex;gap:10px}.quick .btn{padding:8px 18px}.btn.call{background:#e6a53a;color:#2a1c13}
+@media(max-width:720px){.quick{position:static;justify-content:center;padding:4px 0 12px}}
