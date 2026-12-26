@@ -78,7 +78,6 @@ dialog::backdrop{background:rgba(0,0,0,.75)}.dh{display:flex;justify-content:spa
 
 header{position:relative}.quick{position:absolute;top:14px;right:20px;display:flex;flex-direction:column;gap:8px;width:230px;text-align:center;z-index:5}.quick .btn{display:block;padding:7px 12px;font-size:.95rem}.btn.call{background:#e6a53a;color:#2a1c13;list-style:none}.btn.call::-webkit-details-marker{display:none}.quick details{position:relative}.nums{position:absolute;top:100%;left:0;right:0;z-index:6;background:#fff7e8;border:2px solid #e6a53a;border-radius:4px}.nums a{display:block;padding:10px;color:#2a1c13;font-weight:600;text-decoration:none}.nums a+a{border-top:1px solid #c4a878}
 @media(max-width:800px){.quick{position:static;margin:0 auto;padding-bottom:12px}}
-/* woody brown base, black writing */
-:root,:root:root{--grain:rgba(80,45,15,.16);--paper:#bf935f;--panel:#d4b084;--line:#8a6238;--ink:#000;--text:#000;--acc:#000}
-.hero{color:#000;background:repeating-linear-gradient(90deg,rgba(80,45,15,.12) 0 1px,transparent 1px 7px),repeating-linear-gradient(88deg,transparent 0 23px,rgba(80,45,15,.10) 23px 26px,transparent 26px 61px),#c9a06c}
-.hero h1,.hero h1 .hl,.hero p,.st{color:#000}
+/* woody brown buttons, black writing */
+.quick .btn.call,.quick .btn.wa{background:#b98a55 repeating-linear-gradient(90deg,rgba(60,30,10,.18) 0 1px,transparent 1px 7px);color:#000}
+.nums{background:#b98a55}.nums a{color:#000}
