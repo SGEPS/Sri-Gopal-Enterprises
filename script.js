@@ -6,10 +6,10 @@ window.open('https://wa.me/919440295442?text='+encodeURIComponent(m),'_blank');}
 // PHOTOS: put real photos in the "images" folder and list them per product. The name must match the product exactly.
 // Until a product has photos, a sample wood image is shown.
 var PHOTOS={
-  "Commercial":["commercial.jpg","commercial-2.jpg"],
+  "Commercial hardwood":["commercial.jpg","commercial-2.jpg"],
   "Marine":["marine.jpg","marine-2.jpg","marine-3.jpg","marine-4.jpg"]
 };
-var TONES={"Commercial": ["#d8b684", "#a9793f"], "Marine": ["#c8965a", "#8d5a28"], "Waterproof (BWP)": ["#b9824c", "#7a4a22"], "Gurjan red core": ["#a8532f", "#6e2f18"], "Rubberwood": ["#e6cfa2", "#bf9b60"], "Hardwood": ["#8f5c30", "#5c3516"], "Shuttering": ["#a98456", "#4f3318"], "Block boards": ["#d3ad78", "#9a6d36"], "Flush doors": ["#b98a55", "#6f4520"], "PVC doors": ["#e9e4da", "#bfb7a8"], "Plain MDF": ["#b38b5e", "#9a7449"], "Pre-laminated MDF": ["#efe6d6", "#cdbfa5"], "Decorative laminates (Sunmica)": ["#7e8f86", "#56655d"], "Veneers": ["#7a4a2a", "#4a2a14"], "Fevicol wood glues": ["#e8a33a", "#b9791f"], "Industrial adhesives": ["#d9d2c4", "#8b8372"], "Furniture hardware": ["#9a9a96", "#5e5e5b"]};
+var TONES={"Commercial hardwood": ["#d8b684", "#a9793f"], "Marine": ["#c8965a", "#8d5a28"], "Waterproof (BWP)": ["#b9824c", "#7a4a22"], "Gurjan red core": ["#a8532f", "#6e2f18"], "Rubberwood": ["#e6cfa2", "#bf9b60"], "Shuttering": ["#a98456", "#4f3318"], "Block boards": ["#d3ad78", "#9a6d36"], "Flush doors": ["#b98a55", "#6f4520"], "PVC doors": ["#e9e4da", "#bfb7a8"], "Plain MDF": ["#b38b5e", "#9a7449"], "Pre-laminated MDF": ["#efe6d6", "#cdbfa5"], "Decorative laminates (Sunmica)": ["#7e8f86", "#56655d"], "Veneers": ["#7a4a2a", "#4a2a14"], "Fevicol wood glues": ["#e8a33a", "#b9791f"], "Industrial adhesives": ["#d9d2c4", "#8b8372"], "Furniture hardware": ["#9a9a96", "#5e5e5b"]};
 function has(k){return PHOTOS[k]&&PHOTOS[k].length;}
 function slug(k){return k.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
 function thumb(k){document.querySelectorAll('.card[data-k="'+k+'"] .ph').forEach(function(p){p.style.background='url('+PHOTOS[k][0]+') center/cover';});}
@@ -31,3 +31,9 @@ var tabs=document.querySelectorAll('.tab');
 if(tabs.length){var panels=document.querySelectorAll('.panel');
   function sel(i){tabs.forEach(function(t,j){t.setAttribute('aria-selected',j==i);});panels.forEach(function(p,j){p.hidden=j!=i;});}
   tabs.forEach(function(t,i){t.onclick=function(){sel(i);};});sel(0);}
+// Phone menu: adds a Menu button that opens and closes the page links on small screens.
+var bar=document.querySelector('.bar'),nav=bar&&bar.querySelector('nav');
+if(nav){var mb=document.createElement('button');mb.type='button';mb.className='menu';mb.textContent='Menu';nav.id='nav';
+  mb.setAttribute('aria-controls','nav');mb.setAttribute('aria-expanded','false');
+  mb.onclick=function(){var o=bar.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu';};
+  bar.insertBefore(mb,nav);bar.classList.add('js');}

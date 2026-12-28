@@ -81,3 +81,67 @@ header{position:relative}.quick{position:absolute;top:14px;right:20px;display:fl
 /* woody brown buttons, black writing */
 .quick .btn.call,.quick .btn.wa{background:#b98a55 repeating-linear-gradient(90deg,rgba(60,30,10,.18) 0 1px,transparent 1px 7px);color:#000}
 .nums{background:#b98a55}.nums a{color:#000}
+
+/* ===== Screen sizes: phone, tablet, laptop, large monitor ===== */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+img,iframe{max-width:100%}
+.menu{display:none}
+.card{width:100%;touch-action:manipulation;display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch}
+.dh{position:sticky;top:-20px;background:var(--panel);padding:10px 0;margin-top:-10px;z-index:1}
+
+/* phones and tablets: comfortable tap sizes */
+@media(max-width:1024px){
+  nav a,.tab,.btn.sm,.x{min-height:44px}
+  nav a{display:inline-flex;align-items:center}
+  .quick .btn{padding:10px 12px}
+  footer .cols a{padding:9px 0}
+  .cols p a{display:inline-block;padding:9px 0}
+}
+/* tablets: keep the badge and board clear of the heading */
+@media(min-width:721px) and (max-width:1024px){
+  .hero h1{font-size:2.7rem;max-width:13ch}
+  .hero p{max-width:40ch}
+  .layers{width:150px;height:130px;right:5%;top:56%}
+  .sticker{width:104px;height:104px;right:calc(5% + 95px);top:27%}
+  .sticker b{font-size:1.55rem}
+}
+@media(max-width:800px){
+  .quick{flex-direction:row;width:auto;max-width:520px;padding:0 16px 12px}
+  .quick details,.quick>.btn{flex:1 1 0;min-width:0}
+  .quick .btn{padding:11px 6px;font-size:.92rem;line-height:1.3}
+}
+/* phones */
+@media(max-width:720px){
+  .bar.js{flex-direction:row;flex-wrap:wrap;justify-content:space-between;padding:10px 16px}
+  .bar.js .logo{flex-direction:row;gap:10px;font-size:1.05rem}
+  .bar.js .logo img{height:46px}
+  .bar.js .menu{display:block;min-height:44px;padding:8px 16px;font:600 1rem "Source Sans 3",system-ui,sans-serif;color:#fff7e8;background:transparent;border:2px solid #e6a53a;border-radius:4px;cursor:pointer}
+  .bar.js nav{display:none;width:100%}
+  .bar.js.open nav{display:block}
+  .bar.js nav a{display:flex;min-height:48px;border-top:1px solid rgba(255,231,200,.18)}
+  .bar.js nav a:hover,.bar.js nav a[aria-current]{border-bottom:0}
+  section{padding:40px 0}
+  .page{padding-top:30px}
+  .hero{min-height:0}
+  .hero .wrap{padding-top:34px}
+  .home .hero .wrap{padding-bottom:112px}
+  .hero .btn{display:block;text-align:center;margin:10px 0 0}
+  .sticker{bottom:46px;right:22px}
+  .brandbar span:first-child{flex-basis:100%;text-align:center}
+  .home .band{padding:58px 0}
+  .card span{padding:10px;line-height:1.3;overflow-wrap:anywhere}
+  .home .card{box-shadow:4px 4px 0 var(--brass)}
+  form .btn{width:100%}
+  .float{right:12px;bottom:calc(12px + env(safe-area-inset-bottom));padding:10px 16px;font-size:.95rem}
+  .pics{grid-template-columns:1fr}
+  dialog{padding:16px}.dh{top:-16px}
+}
+@media(max-width:360px){.bar.js{padding:10px 12px}.bar.js .logo{font-size:.95rem;gap:8px}.bar.js .logo img{height:40px}.bar.js .menu{padding:8px 11px}}
+/* large monitors: use more of the width */
+@media(min-width:1500px){
+  html{font-size:112.5%}
+  .wrap{max-width:1360px}
+  .layers{width:270px;height:220px;right:max(6%,calc(50% - 640px))}
+  .sticker{right:calc(max(6%,50% - 640px) + 215px);width:142px;height:142px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.card .ph{transition:none!important}}
