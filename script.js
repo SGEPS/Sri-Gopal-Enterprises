@@ -11,10 +11,15 @@ var PHOTOS={
   "Rubberwood":["rubberwood.jpg","rubberwood-2.jpg","rubberwood-4.jpg","rubberwood-5.jpg"],
   "Waterproof (BWP)":["waterproof-bwp.jpg","waterproof-bwp-2.jpg","waterproof-bwp-3.jpg"],
   "Gurjan red core":["gurjan-red-core-3.jpg","gurjan-red-core.jpg","gurjan-red-core-2.jpg","gurjan-red-core-4.jpg"],
-  "Shuttering":["shuttering.jpg","shuttering-2.jpg"]
+  "Shuttering":["shuttering.jpg","shuttering-2.jpg"],
+  "Block boards":["block-boards.jpg","block-boards-2.jpg"],
+  "Flush doors":["flush-doors.jpg","flush-doors-2.jpg","flush-doors-3.jpg"],
+  "PVC doors":["pvc-doors.jpg","pvc-doors-2.jpg"],
+  "Plain MDF":["plain-mdf.jpg","plain-mdf-2.jpg","plain-mdf-3.jpg"],
+  "Pre-laminated MDF":["pre-laminated-mdf.jpg","pre-laminated-mdf-3.jpg"]
 };
 // COVER: which part of a wide photo shows on the product card (0% = left side, 100% = right side). Others use the middle.
-var COVER={"Commercial hardwood":"89%"};
+var COVER={"Commercial hardwood":"89%","Block boards":"97%","Flush doors":"3%","PVC doors":"87%","Plain MDF":"82%"};
 // NOTES: a short line shown under a product's photos.
 var NOTES={"Shuttering":"Sample images showing shuttering in use."};
 var TONES={"Commercial hardwood": ["#d8b684", "#a9793f"], "Marine": ["#c8965a", "#8d5a28"], "Waterproof (BWP)": ["#b9824c", "#7a4a22"], "Gurjan red core": ["#a8532f", "#6e2f18"], "Rubberwood": ["#e6cfa2", "#bf9b60"], "Shuttering": ["#a98456", "#4f3318"], "Block boards": ["#d3ad78", "#9a6d36"], "Flush doors": ["#b98a55", "#6f4520"], "PVC doors": ["#e9e4da", "#bfb7a8"], "Plain MDF": ["#b38b5e", "#9a7449"], "Pre-laminated MDF": ["#efe6d6", "#cdbfa5"], "Decorative laminates (Sunmica)": ["#7e8f86", "#56655d"], "Veneers": ["#7a4a2a", "#4a2a14"], "Fevicol wood glues": ["#e8a33a", "#b9791f"], "Industrial adhesives": ["#d9d2c4", "#8b8372"], "Furniture hardware": ["#9a9a96", "#5e5e5b"]};
