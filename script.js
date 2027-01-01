@@ -16,7 +16,9 @@ var PHOTOS={
   "Flush doors":["flush-doors.jpg","flush-doors-2.jpg","flush-doors-3.jpg"],
   "PVC doors":["pvc-doors.jpg","pvc-doors-2.jpg"],
   "Plain MDF":["plain-mdf.jpg","plain-mdf-2.jpg","plain-mdf-3.jpg"],
-  "Pre-laminated MDF":["pre-laminated-mdf.jpg","pre-laminated-mdf-3.jpg"]
+  "Pre-laminated MDF":["pre-laminated-mdf.jpg","pre-laminated-mdf-3.jpg"],
+  "Decorative laminates (Sunmica)":["decorative-laminates-2.jpg","decorative-laminates-3.jpg"],
+  "Veneers":["veneers.jpg","veneers-2.jpg"]
 };
 // COVER: which part of a wide photo shows on the product card (0% = left side, 100% = right side). Others use the middle.
 var COVER={"Commercial hardwood":"89%","Block boards":"97%","Flush doors":"3%","PVC doors":"87%","Plain MDF":"82%"};
